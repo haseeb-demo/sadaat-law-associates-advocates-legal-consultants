@@ -1,0 +1,189 @@
+{
+  "longitude": 74.314137,
+  "input_id": "d7f7566e-5fab-4910-b4a1-71ef2e6ff9e2",
+  "link": "https://www.google.com/maps/place/SADAAT+LAW+ASSOCIATES+%28Advocates+%26+Legal+Consultants%29/data=!4m7!3m6!1s0x3919058456cc489f:0x52eebe24c8f0780d!8m2!3d31.5623137!4d74.314137!16s%2Fg%2F11grbv8nl2!19sChIJn0jMVoQFGTkRDXjwyCS-7lI?authuser=0&hl=en&g_ep=EgoyMDI2MTIwMi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "5975922820766529549",
+  "title": "SADAAT LAW ASSOCIATES (Advocates & Legal Consultants)",
+  "categories": [
+    "Law firm"
+  ],
+  "category": "Law firm",
+  "address": "Office no. F/F1, Second Floor, SADAAT LAW ASSOCIATES (Advocates & Legal Consultants), Jinnah Tower, 1 Turner Rd, Mozang Chungi, Lahore, 54000, Pakistan",
+  "open_hours": {
+    "Friday": [
+      "7 AM–7 PM"
+    ],
+    "Monday": [
+      "7 AM–7 PM"
+    ],
+    "Saturday": [
+      "9 AM–8 PM"
+    ],
+    "Sunday": [
+      "Closed"
+    ],
+    "Thursday": [
+      "7:30 AM–7 PM"
+    ],
+    "Tuesday": [
+      "7 AM–7 PM"
+    ],
+    "Wednesday": [
+      "7 AM–7 PM"
+    ]
+  },
+  "popular_times": {},
+  "web_site": "",
+  "phone": "+92 321 4435696",
+  "plus_code": "H867+WM Lahore, Pakistan",
+  "review_count": 11,
+  "review_rating": 5,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 0,
+    "5": 11
+  },
+  "latitude": 31.562313699999997,
+  "longtitude": 74.314137,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AABkmLduqswEQg-c6EdDxTgckakBQKiHsXdpU3AH_Kd6Hm4hnMrlTVWWDt-XJAoUs-tSvKOknvHyab28YVsbno-qSRdh-CuGECJvxHmcTLJdBLYMenBrN42q4s_SEOcXayI7VQhI2m0=w408-h544-k-no",
+  "timezone": "Asia/Karachi",
+  "price_range": "",
+  "data_id": "0x3919058456cc489f:0x52eebe24c8f0780d",
+  "street_view_url": "",
+  "place_id": "ChIJn0jMVoQFGTkRDXjwyCS-7lI",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "114024496748382350136",
+    "name": "SADAAT LAW ASSOCIATES (Advocates & Legal Consultants) (Owner)",
+    "link": "https://www.google.com/maps/contrib/114024496748382350136"
+  },
+  "complete_address": {
+    "borough": "Mozang Chungi",
+    "street": "Office no. F/F1, Second Floor, Jinnah Tower, 1 Turner Rd",
+    "city": "Lahore",
+    "postal_code": "54000",
+    "state": "",
+    "country": "PK"
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Saad Gul",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjUlXaXEdx1p26PVuCzKTQr1HKnISIMeq18pMm_-o1DvBTKFU0zd=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Excellent lawyer, very frank and can heladle.simole to complex cases.\nNot expensive at all and provided free advice.\nDefinitely go with a professional like Asad Shah at this law associates but be aware of the market pricing and lawyers commitment as well.",
+      "Images": null,
+      "When": "2 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUMzNW9MSVRREAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111325024715452855215/reviews?hl=en-US",
+      "posted_at_unix_micros": 1730793472922406,
+      "updated_at_unix_micros": 1730793472922406,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellent lawyer, very frank and can heladle.simole to complex cases.\nNot expensive at all and provided free advice.\nDefinitely go with a professional like Asad Shah at this law associates but be aware of the market pricing and lawyers commitment as well.",
+      "text_translated": "",
+      "published_at": "2024-11-05T07:57:52.922406Z"
+    },
+    {
+      "Name": "Farhan Nasir",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocLV7ganChQmsgc9UC8KazT4gTXhTjCSFkmofw36geYZm6x4WQ=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "What a wonderfully articulate lawyer . Very professional and responsible . Always reach   the last mile .",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUQ4amE3WEJnEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/105549695867695242253/reviews?hl=en-US",
+      "posted_at_unix_micros": 1595610411478302,
+      "updated_at_unix_micros": 1595610411478302,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "What a wonderfully articulate lawyer . Very professional and responsible . Always reach   the last mile .",
+      "text_translated": "",
+      "published_at": "2020-07-24T17:06:51.478302Z"
+    },
+    {
+      "Name": "Ali jafri",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocKjBKG2eLiXFeguTFe8_ZjTrYDEFMuokbLzps0XhHWxyvPhVg=s120-c-rp-mo-br100",
+      "Rating": 5,
+      "Description": "Wonderful people.... Best satisfaction... Perfect professionals",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUQ4OVlDS3pBRRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/111168387205345104467/reviews?hl=en-US",
+      "posted_at_unix_micros": 1595574506784246,
+      "updated_at_unix_micros": 1595590281808276,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Wonderful people.... Best satisfaction... Perfect professionals",
+      "text_translated": "",
+      "reply_text_original": "Thank you. We appreciate your honesty and trust in us. Looking farword to serve you as always.",
+      "reply_language": "en",
+      "reply_posted_at_unix_micros": 1595613984000000,
+      "reply_updated_at_unix_micros": 1595613984000000,
+      "published_at": "2020-07-24T07:08:26.784246Z"
+    },
+    {
+      "Name": "Syed Ali",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjVyylXnXcFPEB-pRA16P4ynFEJU2mezBwPrp6nU9mO0NtB1KIgK=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "Excellency with professional lawyers",
+      "Images": null,
+      "When": "3 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNsOXFxUEtBEAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103701630370013994273/reviews?hl=en-US",
+      "posted_at_unix_micros": 1700295911310071,
+      "updated_at_unix_micros": 1700295911310071,
+      "language": "en",
+      "translated_lang": "",
+      "text_original": "Excellency with professional lawyers",
+      "text_translated": "",
+      "published_at": "2023-11-18T08:25:11.310071Z"
+    },
+    {
+      "Name": "Husnain Shah",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a-/ALV-UjXymvQ09Dc1GBRkJZxlYKbqrzflz9BVOY5MqJalOd-cnSR2W5Vq=s120-c-rp-mo-ba12-br100",
+      "Rating": 5,
+      "Description": "",
+      "Images": null,
+      "When": "6 years ago",
+      "review_id": "ChZDSUhNMG9nS0VJQ0FnSUNDd003T09REAE",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 5,
+      "author_url": "https://www.google.com/maps/contrib/103696482539515178600/reviews?hl=en-US",
+      "posted_at_unix_micros": 1596727729150106,
+      "updated_at_unix_micros": 1596727729150106,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2020-08-06T15:28:49.150106Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
